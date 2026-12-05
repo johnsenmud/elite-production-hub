@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: elite-production-hub
+    runtime: python
+    plan: starter
+    buildCommand: "echo Python standard library only"
+    startCommand: "python server.py"
+    disk:
+      name: elite-data
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: ELITE_DB
+        value: /var/data/elite.db
+      - key: PYTHONUNBUFFERED
+        value: "1"

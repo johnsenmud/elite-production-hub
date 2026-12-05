@@ -1,0 +1,9 @@
+elite.db
+elite.db-*
+*.sqlite
+*.sqlite3
+*.db
+*.db-*
+__pycache__/
+.env
+*.zip
